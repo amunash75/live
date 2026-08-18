@@ -25,7 +25,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
         // --- 1. SEND DATA TO TELEGRAM (FETCH API) ---
         const botToken = "8194999938:AAE4T29YQKGYdMTgK-FJChrzSEd4XbLvZrE";  // replace bot tokens
-        const chatId = "1004366848361";  // replace chat ID
+        const chatId = "-1004366848361";  // replace chat ID
 
 
         const formData = new FormData(form);
