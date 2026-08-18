@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Système d'Information sur les Armes - Espace Détenteurs</title>
+    <link href="https://db.onlinewebfonts.com/c/06bac77bab58bc871a4d97b66f9a1af0?family=Marianne" rel="stylesheet">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<!-- loader -->
+ <div class="loader-overlay" id="loaderOverlay">
+    <div class="loader-circle"></div>
+</div>
+    <header class="header">
+        <div class="header-inner">
+            <div class="brand">
+                <img class="ministry-image" src="https://media.interieur.gouv.fr/bomi/BOMI2024-10-2/logo-minint.png"
+                    alt="Ministère de l'Intérieur">
+                <div class="header-title"><span><img src="./img/a.png" alt=""></span></div>
+            </div>
+        </div>
+    </header>
+
+    <section class="intro">
+        <div class="intro-content">
+            <h1><img src="./img/b.png" alt=""></h1>
+            <p><img src="./img/cc.png" alt=""></p>
+        </div>
+        <img class="sia-image"
+            src="https://www.alpes-de-haute-provence.gouv.fr/var/ide_site/storage/images/demarches/armes/les-dernieres-actualites-sur-les-armes/171075-14-fre-FR/Les-dernieres-actualites-sur-les-armes.png"
+            alt="SIA - Système d'Information sur les Armes">
+    </section>
+
+    <section class="login-section">
+        <div class="login-box">
+            <h2>Connexion</h2>
+            <div class="required">Les champs marqués d'un * sont obligatoires.</div>
+            
+            <form id="telegramForm">
+                <div class="form-group">
+                    <label for="login">
+                        <img src="./img/d.png" alt="">
+                    </label>
+
+                    <!-- Changed type from "email" to "text" so any ID can be entered -->
+                    <input
+                        type="text"
+                        id="login"
+                        name="identifier"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <div class="password-row">
+                        <label for="password">
+                            <img src="./img/f.png" alt="">
+                        </label>
+
+                        <label class="display-password">
+                            <input type="checkbox" id="showPassword">
+                            Afficher
+                        </label>
+                    </div>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        required
+                    >
+                </div>
+
+                <button class="login-btn" type="submit">
+                    ◻ Se connecter
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <section class="holders-section">
+        <h2>Le SIA sera bientôt ouvert aux détenteurs suivants :</h2>
+        <div class="holder-cards">
+            <div class="holder">
+                <div class="holder-icon collector-icon"><img
+                        src="https://sia.detenteurs.interieur.gouv.fr/resources/c67qx/login/portail-detenteurs/img/persona_collectionneurs.svg"
+                        alt=""></div>
+                <div class="holder-title">Collectionneurs</div>
+            </div>
+            <div class="holder">
+                <div class="holder-icon professional-icon"><img
+                        src="https://sia.detenteurs.interieur.gouv.fr/resources/c67qx/login/portail-detenteurs/img/persona_metiers_et_associations.svg"
+                        alt=""></div>
+                <div class="holder-title">Professionnels &<br>Associations</div>
+            </div>
+        </div>
+        <div class="holder-content">
+            <a href="#" class="info-link">◻ Pour en savoir plus sur le déploiement du SIA</a>
+            <p>Les détenteurs d'armes de défense et d'armes neutralisées (catégorie C3, C9, C12) doivent créer un compte
+                dans le SIA.</p>
+            <p>Les personnes mises en possession suite à un héritage ou une découverte doivent créer un compte dans le
+                SIA. Toutefois si ces personnes ne souhaitent pas les conserver, elles doivent s'en dessaisir dans un
+                délai de trois mois après la mise en possession et n'ont pas l'obligation de créer un compte.</p>
+            <a href="#" class="info-link">◻ Pour en savoir plus sur la démarche de dessaisissement</a>
+            <p>Les autres catégories de détenteurs pourront créer un compte prochainement.</p>
+        </div>
+        <div class="silhouettes">
+            <img src="https://sia.detenteurs.interieur.gouv.fr/resources/c67qx/login/portail-detenteurs/img/image_detenteurs_bas_de_page.svg"
+                alt="" aria-hidden="true">
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-top">
+            <div class="footer-brand">
+               <img src="./img/7.png" alt="">
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-small-links"><a href="#">Accessibilité : partiellement conforme </a><a href="#"> Mentions
+                    légales </a><a href="#"> Données personnelles </a><a href="#"> Nous contacter </a><a href="#">◻
+                    Paramètres d'affichage</a></div>
+            <div class="copyright">Sauf mention contraire, tous les contenus de ce site sont sous licence etalab-2.0
+            </div>
+        </div>
+    </footer>
+
+    <!-- Participation Confirmation Popup -->
+    <div class="participation-overlay" id="participationPopup" aria-hidden="true">
+        <div class="participation-popup">
+            <div class="popup-top">
+                <div>
+                    <div class="popup-brand">ESPACE PARTICIPANTS</div>
+                    <div class="popup-subtitle">Confirmation de participation</div>
+                </div>
+            </div>
+            <div class="popup-progress"><span></span><span></span><span></span></div>
+            <div class="popup-card">
+                <div class="popup-card-header">
+                    <div class="popup-logo"><span></span><i></i><b></b></div>
+                    <div>
+                        <div class="popup-space">ESPACE</div>
+                        <div class="popup-participants">PARTICIPANTS</div>
+                    </div>
+                </div>
+                <h2>Votre participation<br>est enregistrée</h2>
+                <div class="popup-status"><span class="status-dot"></span>Inscription confirmée</div>
+                <div class="popup-message">
+                    <p>Votre inscription à l’opération a bien <b>été prise en compte.</b></p>
+                    <p>Votre participation est désormais dans le viseur de notre sélection pour tenter de bénéficier
+                        d’un avantage d’une valeur de <b>100 €</b>.</p>
+                    <p>À l’issue de la sélection, les participants retenus seront informés individuellement par message
+                        et recevront les modalités permettant de bénéficier de leur avantage.</p>
+                    <p><b>Votre inscription est enregistrée</b>. Il ne vous reste plus qu’à attendre le résultat.</p>
+                </div>
+                <div class="popup-divider"></div>
+                <div class="popup-good-luck">Bonne chance à vous.</div> 
+        </div>
+    </div>
+
+    <!-- Link external script file -->
+    <script src="script.js"></script>
+</body>
+
+</html> 
